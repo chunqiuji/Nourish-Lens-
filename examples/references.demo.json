@@ -1,0 +1,58 @@
+{
+  "vitamin_c_mg": {
+    "kind": "reference",
+    "value": 75,
+    "source": "Synthetic UI example only; not an individual recommendation",
+    "population": "Fictional demo profile",
+    "reference_type": "Synthetic display reference",
+    "review_date": "2026-11-27"
+  },
+  "energy_kcal": {
+    "kind": "range",
+    "value": {"low": 2000, "high": 2400},
+    "source": "Synthetic UI example only; not a recommended calorie plan",
+    "population": "Fictional demo profile",
+    "reference_type": "Synthetic display reference",
+    "review_date": "2026-11-27"
+  },
+  "protein_g": {
+    "kind": "reference",
+    "value": 90,
+    "source": "Synthetic UI example only; not an individual recommendation",
+    "population": "Fictional demo profile",
+    "reference_type": "Synthetic display reference",
+    "review_date": "2026-11-27"
+  },
+  "carbs_total_g": {
+    "kind": "reference",
+    "value": 260,
+    "source": "Synthetic UI example only; not an individual recommendation",
+    "population": "Fictional demo profile",
+    "reference_type": "Synthetic display reference",
+    "review_date": "2026-11-27"
+  },
+  "fat_g": {
+    "kind": "reference",
+    "value": 70,
+    "source": "Synthetic UI example only; not an individual recommendation",
+    "population": "Fictional demo profile",
+    "reference_type": "Synthetic display reference",
+    "review_date": "2026-11-27"
+  },
+  "fiber_g": {
+    "kind": "reference",
+    "value": 25,
+    "source": "WHO Healthy diet; https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "population": "General adult population; context only, not an individual prescription",
+    "reference_type": "Population dietary recommendation; illustrative comparison",
+    "review_date": "2026-11-27"
+  },
+  "sodium_mg": {
+    "kind": "limit",
+    "value": 2000,
+    "source": "WHO Sodium reduction; https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+    "population": "General adult population; context only, not an individual prescription",
+    "reference_type": "Population dietary limit; illustrative comparison",
+    "review_date": "2026-11-27"
+  }
+}

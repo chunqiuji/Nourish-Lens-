@@ -1,0 +1,82 @@
+{
+  "demo": true,
+  "meal_id": "demo-lunch-2026-11-27",
+  "meal_type": "lunch",
+  "is_main_meal": true,
+  "date": "2026-11-27",
+  "eaten_at": "2026-11-27T12:30:00-05:00",
+  "evidence_ids": ["synthetic-example-serving-1"],
+  "assumptions": [
+    "Synthetic demonstration, not a real photo analysis or a food composition reference.",
+    "Illustrative cooked-food portions; added oil estimated at 3–8 g consumed.",
+    "Unlisted micronutrients remain unknown; values are for software demonstration only."
+  ],
+  "items": [
+    {
+      "name": "Example cooked lentils / 示例熟扁豆",
+      "amount_g": {"low": 120, "high": 160},
+      "weight_basis": "cooked",
+      "source": {
+        "label": "Synthetic test data; not for dietary decisions",
+        "locator": "synthetic:demo-lentils-v1",
+        "accessed_date": "2026-11-27",
+        "weight_basis": "cooked"
+      },
+      "nutrients_per_100g": {
+        "energy_kcal": 116,
+        "protein_g": 9,
+        "carbs_total_g": 20,
+        "fat_g": 0.4,
+        "fiber_g": 8,
+        "sodium_mg": 2,
+        "potassium_mg": 370,
+        "calcium_mg": 20,
+        "iron_mg": 3,
+        "zinc_mg": 1,
+        "vitamin_c_mg": 1,
+        "vitamin_d_ug": null,
+        "vitamin_b12_ug": null
+      }
+    },
+    {
+      "name": "Example cooked vegetables / 示例熟蔬菜",
+      "amount_g": {"low": 80, "high": 120},
+      "weight_basis": "cooked",
+      "source": {
+        "label": "Synthetic test data; not for dietary decisions",
+        "locator": "synthetic:demo-vegetables-v1",
+        "accessed_date": "2026-11-27",
+        "weight_basis": "cooked"
+      },
+      "nutrients_per_100g": {
+        "energy_kcal": 35,
+        "protein_g": 2,
+        "carbs_total_g": 7,
+        "fat_g": 0.5,
+        "fiber_g": 3,
+        "sodium_mg": 30,
+        "calcium_mg": 40,
+        "vitamin_c_mg": {"low": 25, "high": 50}
+      }
+    },
+    {
+      "name": "Example consumed oil / 示例实际摄入油",
+      "amount_g": {"low": 3, "high": 8},
+      "weight_basis": "as_sold",
+      "source": {
+        "label": "Synthetic test data; not for dietary decisions",
+        "locator": "synthetic:demo-oil-v1",
+        "accessed_date": "2026-11-27",
+        "weight_basis": "as_sold"
+      },
+      "nutrients_per_100g": {
+        "energy_kcal": 900,
+        "protein_g": 0,
+        "carbs_total_g": 0,
+        "fat_g": 100,
+        "fiber_g": 0,
+        "sodium_mg": 0
+      }
+    }
+  ]
+}

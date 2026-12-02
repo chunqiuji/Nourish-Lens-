@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nourish Lens · 食光营养"
+  short_description: "Saved profiles, meal timing, and visual daily nutrition"
+  default_prompt: "Use $nourish-lens to load my saved profile, log this food in local time, and show my cumulative nutrition with icon-led progress bars."
